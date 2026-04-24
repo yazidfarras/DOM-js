@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+
+<body class="bg-gray-300 flex items-center justify-center h-screen ">
+    <div class="mb-4 bg-white p-8 rounded-2xl shadow-lg w-80 ">
+        <h2 class=" flex items-center justify-center text-2xl font-semibold text-pink-200 ">Login</h2>
+        <form id="loginform">
+            <!-- username -->
+            <div class="mb-4">
+                <label class="block text-gray-700">Username</label>
+                <input type="text" 
+                placeholder="masukkan username...." id="username" 
+                class="w-full mt-1 p-2 border rounded-lg focus-within:outline-none focus:ring-2 focus:ring-blue-400">
+            </div>
+            <!-- password -->
+             <div class="mb-4">
+                <label class="block text-gray-700">Password</label>
+                <input type="password" placeholder="password" id="password"
+                 class="w-full mt-1 p-2 border rounded-lg focus-within:outline-none focus:ring-2 focus:ring-blue-400">
+             </div>
+
+             <!-- button -->
+              <button type="submit" class="py-2 px-6 bg-pink-200 text-white rounded-md hover:bg-white hover:text-pink-200 border hover:border-black transition-colors ease-in">Login</button>
+
+
+        </form>
+
+        <!-- output -->
+        <p id="message" class="text-center mt-4 text-sm"></p>
+
+    </div>
+<script src="/Dom 4/main4.js"></script>
+</body>
+
+</html>
